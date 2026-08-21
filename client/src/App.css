@@ -1,0 +1,240 @@
+.page-container {
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.registration-card {
+  width: 100%;
+  max-width: 850px;
+  margin: auto;
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+.form-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e8edff;
+  border-radius: 50%;
+  font-size: 32px;
+}
+
+.form-header h1 {
+  margin: 0;
+  font-size: 32px;
+  color: #202942;
+}
+
+.form-header p {
+  margin-top: 8px;
+  color: #777;
+  font-size: 15px;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 30px;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #eeeeee;
+  color: #3448a8;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #333;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 14px;
+  border: 1px solid #d6d9e0;
+  border-radius: 9px;
+  background: #fafbfc;
+  color: #333;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #5266d9;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(82, 102, 217, 0.1);
+}
+
+.form-group textarea {
+  resize: vertical;
+  font-family: inherit;
+}
+
+.radio-group {
+  display: flex;
+  gap: 30px;
+  margin-top: 10px;
+}
+
+.radio-option {
+  display: flex !important;
+  align-items: center;
+  gap: 7px;
+  font-weight: 500 !important;
+  cursor: pointer;
+}
+
+.radio-option input {
+  width: auto !important;
+  cursor: pointer;
+}
+
+.button-group {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.reset-btn,
+.submit-btn,
+.register-again {
+  border: none;
+  padding: 13px 25px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.reset-btn {
+  background: #eeeeee;
+  color: #444;
+}
+
+.reset-btn:hover {
+  background: #dddddd;
+}
+
+.submit-btn {
+  background: #5266d9;
+  color: white;
+}
+
+.submit-btn:hover {
+  background: #3f51b5;
+  transform: translateY(-2px);
+}
+
+.success-box {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.success-icon {
+  width: 80px;
+  height: 80px;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #dff7e7;
+  color: #22a052;
+  border-radius: 50%;
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.success-box h2 {
+  margin-top: 25px;
+  color: #222;
+}
+
+.success-box p {
+  color: #555;
+}
+
+.success-text {
+  font-size: 14px;
+}
+
+.register-again {
+  margin-top: 20px;
+  background: #5266d9;
+  color: white;
+}
+
+.register-again:hover {
+  background: #3f51b5;
+}
+
+footer {
+  text-align: center;
+  margin-top: 25px;
+  color: #777;
+  font-size: 13px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 700px) {
+
+  .registration-card {
+    padding: 25px 20px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .form-header h1 {
+    font-size: 26px;
+  }
+
+  .radio-group {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .button-group {
+    flex-direction: column-reverse;
+  }
+
+  .reset-btn,
+  .submit-btn {
+    width: 100%;
+  }
+}
